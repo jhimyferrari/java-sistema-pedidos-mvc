@@ -1,0 +1,9 @@
+services:
+  db:
+    image: mysql:8.0             # imagem do MySQL
+    container_name: db_java_pedidos    # nome do container
+    environment:
+      MYSQL_ROOT_PASSWORD: 123  # senha do root
+      MYSQL_DATABASE: sistemapedidos    # banco inicial
+    ports:
+      - "3306:3306"
